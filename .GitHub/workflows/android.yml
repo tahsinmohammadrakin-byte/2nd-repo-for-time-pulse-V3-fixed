@@ -7,7 +7,7 @@ on:
   push:
     paths:
       - 'TimePulse_V3_project_fixed.zip'
-      - '.github/workflows/android.yml'
+      - '.Github/workflows/android.yml'
 
 permissions:
   contents: read
